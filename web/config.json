@@ -1,0 +1,50 @@
+{
+  "label": "Municipality",
+  "search": "Candidate, office or year",
+  "default_group": "ON:Toronto",
+  "default_query": "1972 Mayor",
+  "source_note": "Canadian Municipal Elections Database, version 6. Coverage differs by community and year. Candidate totals and outcomes are historical records.",
+  "credit": "Canadian Municipal Elections Database by Reed Merrill, Jack Lucas, Kelly Blidook, Sandra Breux, Laura Conrad, Gabriel Eidelman, Royce Koop, Daniella Marciano, Zack Taylor, Salomé Vallette, Martin Horak and Amanda Gutzke, with contributing archives. Released under CC0 1.0.",
+  "related": [
+    [
+      "Current representatives",
+      "https://coolcode.ca/civiclookup/"
+    ],
+    [
+      "Government records",
+      "https://coolcode.ca/governmentmemory/"
+    ]
+  ],
+  "examples": [
+    [
+      "toronto-mayor-1972",
+      "Toronto mayoral election candidates in 1972",
+      "ON:Toronto",
+      "1972 Mayor"
+    ],
+    [
+      "abbotsford-mayor-2022",
+      "Abbotsford mayoral election candidates in 2022",
+      "BC:Abbotsford",
+      "2022 Mayor"
+    ],
+    [
+      "vancouver-mayor-2022",
+      "Vancouver mayoral election candidates in 2022",
+      "BC:Vancouver",
+      "2022 Mayor"
+    ],
+    [
+      "calgary-mayor-2021",
+      "Calgary mayoral election candidates in 2021",
+      "AB:Calgary",
+      "2021 Mayor"
+    ],
+    [
+      "halifax-mayor-2020",
+      "Halifax mayoral election candidates in 2020",
+      "NS:Halifax",
+      "2020 Mayor"
+    ]
+  ]
+}
