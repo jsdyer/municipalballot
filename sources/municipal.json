@@ -1,0 +1,103 @@
+[
+  {
+    "csd": "5915001", "year": 2026, "checked": "2026-12-05",
+    "source": "https://www.tol.ca/the-township/elections/2026-elections/2026-election-results",
+    "turnout": "34,029 ballots cast · 31.55% turnout",
+    "races": [
+      {"office": "Mayor", "seats": 1, "candidates": [
+        ["Jay Lundgren",18302,true,"Langley Strong"],
+        ["Eric Woodward",15459,false,"Progress for Langley"]
+      ]},
+      {"office": "Councillor", "seats": 8, "candidates": [
+        ["Margaret Kunst",17338,true,"Langley Strong"],
+        ["Barb Martens",16641,true,"Langley Strong"],
+        ["Blair Whitmarsh",16501,true,"Langley Strong"],
+        ["Kim Richter",16280,true,"Langley Strong"],
+        ["Teresa Townsley",15251,true,"Langley Strong"],
+        ["Lauren Chalus",14650,true,"Langley Strong"],
+        ["Michael V. Pratt",12872,true,"Progress for Langley"],
+        ["Steve Ferguson",12044,true,"Progress for Langley"],
+        ["June Park",11827,false,"Progress for Langley"],
+        ["Michele St. Germain",11586,false,"Progress for Langley"],
+        ["Tim Baillie",11430,false,"Progress for Langley"],
+        ["Rob Rindt",11415,false,"Progress for Langley"],
+        ["Tess Rouse",11052,false,"Progress for Langley"],
+        ["Shumail Javed",10186,false,"Langley Strong"],
+        ["Andy Shen",8897,false,""],
+        ["Sarb Rai",8721,false,"Progress for Langley"],
+        ["Mike Parker",7257,false,""],
+        ["Leith White",7056,false,""],
+        ["Benjamin Neff",4946,false,""],
+        ["Resha Sabti",3580,false,""]
+      ]},
+      {"office": "School trustee", "seats": 5, "candidates": [
+        ["Charlie Fox",16528,true,"Langley Strong"],
+        ["Holly Dickinson",15287,true,"Langley Strong"],
+        ["Neil Turner",14945,true,"Langley Strong"],
+        ["Candy Ashdown",13680,true,"Langley Strong"],
+        ["Kathie Dalziel",13501,true,"Langley Strong"],
+        ["Sean Stevenson",10822,false,"Progress for Langley"],
+        ["Matt Burck",10122,false,"Progress for Langley"],
+        ["Betty Siegel",10119,false,"Progress for Langley"],
+        ["Norma Jean Maxwell",9890,false,"Progress for Langley"],
+        ["Olivia Lake De Meza",9121,false,"Progress for Langley"],
+        ["Tina Patterson",5274,false,""],
+        ["Blake Venechuk",3862,false,""],
+        ["Alex Joehl",3169,false,""],
+        ["Carlos Suarez Rubio",2479,false,""],
+        ["Jared Evans",2274,false,""]
+      ]}
+    ]
+  },
+  {
+    "csd": "5915002", "year": 2026, "checked": "2026-12-05",
+    "source": "https://www.langleycity.ca/2026Results",
+    "turnout": "6,209 ballots cast · 28.5% turnout",
+    "races": [
+      {"office": "Mayor", "seats": 1, "candidates": [
+        ["Delaney Mack",3753,true,"Achieving for Langley City"],
+        ["Nathan Pachal",2411,false,"Langley City First"]
+      ]},
+      {"office": "Councillor", "seats": 6, "candidates": [
+        ["Andrew Flitton",3236,true,"Achieving for Langley City"],
+        ["Michael Hylands",3094,true,"Achieving for Langley City"],
+        ["Scott Thompson",3034,true,"Achieving for Langley City"],
+        ["Rick Orlando",2799,true,"Achieving for Langley City"],
+        ["Simi Rajput",2737,true,"Achieving for Langley City"],
+        ["Heather Jenkins",2488,true,"Langley City First"],
+        ["Rosemary Wallace",2452,false,"Langley City First"],
+        ["Paul Albrecht",2277,false,"Langley City First"],
+        ["Jeff Jacobs",2199,false,"Langley City First"],
+        ["Shawn Caldera",1973,false,"Langley City First"],
+        ["Mike Solyom",1967,false,"Langley City First"],
+        ["Val Van Den Broek",1453,false,""],
+        ["Jennifer Denman",1090,false,""],
+        ["Bruce Downing",680,false,""],
+        ["Samuel Otim",580,false,""],
+        ["Gurjit Dhillon",463,false,""]
+      ]},
+      {"office": "School trustee", "seats": 2, "candidates": [
+        ["Tony Ward",2106,true,"Langley Strong"],
+        ["Celene Hoag",2033,true,""],
+        ["Jennifer Elderkin",1935,false,""],
+        ["Laura Wierenga",1821,false,""],
+        ["Marshall Austin",1410,false,""]
+      ]}
+    ]
+  },
+  {
+    "csd": "5915001", "year": 2025, "checked": "2026-12-05",
+    "source": "https://www.tol.ca/the-township/elections/2025-council-by-election/results",
+    "races": [
+      {"office": "Councillor", "by_election": true, "seats": 1, "candidates": [
+        ["Blair Whitmarsh",3107,true,""],
+        ["John Aldag",1638,false,""],
+        ["Resha Sabti",400,false,""],
+        ["Paul Chhina",328,false,""],
+        ["Val Van Den Broek",215,false,""],
+        ["Jami Watson",134,false,""],
+        ["Saurabh Seth",82,false,""]
+      ]}
+    ]
+  }
+]

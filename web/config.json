@@ -1,9 +1,9 @@
 {
   "label": "Municipality",
-  "search": "Candidate, office or year",
-  "default_group": "ON:Toronto",
-  "default_query": "1972 Mayor",
-  "source_note": "Canadian Municipal Elections Database, version 6. Coverage differs by community and year. Candidate totals and outcomes are historical records.",
+  "search": "Candidate or office",
+  "default_group": "BC:Langley",
+  "default_query": "",
+  "source_note": "Monthly checks look for new Canadian Municipal Elections Database editions. Separately reviewed municipal returns add selected recent races. Coverage varies by place. A missing year means no result is saved here. For an election outside this collection, check the municipality’s website.",
   "credit": "Canadian Municipal Elections Database by Reed Merrill, Jack Lucas, Kelly Blidook, Sandra Breux, Laura Conrad, Gabriel Eidelman, Royce Koop, Daniella Marciano, Zack Taylor, Salomé Vallette, Martin Horak and Amanda Gutzke, with contributing archives. Released under CC0 1.0.",
   "related": [
     [
@@ -20,6 +20,30 @@
     ]
   ],
   "examples": [
+    [
+      "langley-township-2026",
+      "Langley Township election results in 2026",
+      "BC:Langley",
+      "2026 Langley Township"
+    ],
+    [
+      "langley-city-2026",
+      "Langley City election results in 2026",
+      "BC:Langley",
+      "2026 Langley City"
+    ],
+    [
+      "langley-township-2025",
+      "Langley Township council by-election in 2025",
+      "BC:Langley",
+      "2025"
+    ],
+    [
+      "langley-mayors-2022",
+      "Langley Township and City mayors in 2022",
+      "BC:Langley",
+      "2022 Mayor"
+    ],
     [
       "toronto-mayor-1972",
       "Toronto mayoral election candidates in 1972",
@@ -50,5 +74,6 @@
       "NS:Halifax",
       "2020 Mayor"
     ]
-  ]
+  ],
+  "default_year": "2026"
 }

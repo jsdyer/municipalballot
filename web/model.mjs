@@ -9,5 +9,16 @@ export function recordText(record) {
 }
 export function matches(record, query) {
   const text = record._search || recordText(record);
-  return searchTokens(query).every(token => text.includes(token));
+  return searchTokens(query).every(token => /^\d{4}$/.test(token) ? electionYear(record)===token : text.includes(token));
+}
+
+export function electionYear(record) {
+  return String(record.year ?? record.t?.match(/, (\d{4})(?: ·|$)/)?.[1] ?? '');
+}
+export function filterRecords(records, query, year, place) {
+  return records.filter(r => (!place || r.a === place) && (!year || electionYear(r) === year) && matches(r,query));
+}
+export function orderRaces(a,b) {
+  const priority = r => ({mayor:0,councillor:1,'school trustee':2}[r.office?.toLowerCase()] ?? 3);
+  return Number(electionYear(b))-Number(electionYear(a)) || priority(a)-priority(b);
 }

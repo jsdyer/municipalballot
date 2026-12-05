@@ -1,13 +1,17 @@
 {
   "id": "municipalballot",
   "title": "Municipal Ballot",
-  "description": "Explore historical municipal election candidates, votes and winners across Canada.",
+  "description": "Find who ran, who won and how many votes they received. Compare Langley Township and Langley City or explore earlier Canadian municipal elections.",
   "category": "explorers",
   "tags": [
     "municipal elections",
     "candidates",
     "history",
-    "Canada"
+    "Canada",
+    "Langley",
+    "mayor",
+    "council",
+    "school trustee"
   ],
   "icon": "map",
   "url": "/municipalballot/",
@@ -16,6 +20,7 @@
   "access": "browser",
   "data_info": {
     "mode": "snapshot",
-    "detail": "Canadian Municipal Elections Database, version 6. Coverage differs by community and year. Candidate totals and outcomes are historical records."
+    "detail": "Monthly checks look for new Canadian Municipal Elections Database editions. Separately reviewed municipal returns add selected recent races. Coverage varies by place.",
+    "cadence": "Monthly"
   }
 }

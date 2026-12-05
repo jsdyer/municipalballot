@@ -33,6 +33,44 @@ def main():
                 page.wait_for_timeout(350)
                 assert page.locator('img').count() == 0
                 assert '0 matching records' in page.locator('#status').inner_text()
+                base = f'http://127.0.0.1:{server.server_port}/example-tool/'
+                for width in [320, 1200]:
+                    page.set_viewport_size(dict(width=width, height=950))
+                    page.goto(base)
+                    page.wait_for_selector('.tally')
+                    assert page.locator('.record').count() == 6
+                    assert '1,342 votes' in page.locator('.record').nth(0).inner_text()
+                    assert '2,843 votes' in page.locator('.record').nth(1).inner_text()
+                    assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+                    page.select_option('#year', '2022')
+                    page.fill('#query','Mayor')
+                    assert page.locator('.record').count() == 2
+                    assert page.locator('.won').count() == 2
+                    page.goto(base+'?area=ON%3AToronto&q=1972+Mayor')
+                    page.wait_for_selector('.record')
+                    page.fill('#group','Langley')
+                    page.locator('#suggest').get_by_text('Langley Township',exact=True).click()
+                    page.wait_for_selector('.tally')
+                    assert page.input_value('#query') == ''
+                    page.select_option('#year','2025')
+                    assert 'Blair Whitmarsh' in page.locator('.record').inner_text()
+                    page.goto(base+page.get_attribute('#share','href'))
+                    page.wait_for_selector('.tally')
+                    assert page.input_value('#year') == '2025'
+                    assert page.locator('.record').count() == 1
+                    page.goto(base+'places/langley-city-2026/')
+                    assert 'Delaney Mack' in page.inner_text('main')
+                    page.get_by_text('Explore these results and change year').click()
+                    page.wait_for_selector('.tally')
+                    assert page.locator('.record').count() == 3
+                    assert page.locator('#year').input_value() == '2026'
+                    assert 'Jay Lundgren' not in page.inner_text('#results')
+                    page.goto(base+'places/langley-township-2026/')
+                    assert page.locator('.record').count() == 3
+                    assert 'By-election' not in page.inner_text('main')
+                    page.goto(base+'?area=BC%3ALangley&q=2026')
+                    page.wait_for_selector('.tally')
+                    assert page.locator('.record').count() == 6
                 assert not errors, errors
                 browser.close()
         finally:
