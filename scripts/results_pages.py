@@ -70,7 +70,7 @@ def build_results(root, stage, tool):
         (destination / 'index.html').write_text(body, encoding='utf-8')
         routes.append((slug, title, url))
     links = ''.join(f'<li><a href="./{escape(slug)}/">{escape(title)}</a></li>' for slug, title, _ in routes)
-    directory_html = f'''<!doctype html><html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Examples · {escape(tool['title'])}</title><link rel="canonical" href="https://coolcode.ca/{tool['id']}/places/"><link rel="stylesheet" href="../style.css"></head><body><header><a href="https://coolcode.ca/">CoolCode.ca</a><a href="../">{escape(tool['title'])}</a></header><main><h1>Explore examples</h1><p>{escape(config['source_note'])}</p><ul>{links}</ul></main></body></html>'''
+    directory_html = f'''<!doctype html><html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Examples · {escape(tool['title'])}</title><link rel="canonical" href="https://coolcode.ca/{tool['id']}/places/"><link rel="stylesheet" href="../style.css"><script defer src="/assets/tool-finder.js" referrerpolicy="no-referrer"></script></head><body><header><a href="https://coolcode.ca/">CoolCode.ca</a><a href="../">{escape(tool['title'])}</a></header><main><h1>Explore examples</h1><p>{escape(config['source_note'])}</p><ul>{links}</ul></main></body></html>'''
     (directory / 'index.html').write_text(directory_html, encoding='utf-8')
     xml = ET.Element('urlset', xmlns='http://www.sitemaps.org/schemas/sitemap/0.9')
     for url in [f"https://coolcode.ca/{tool['id']}/", f"https://coolcode.ca/{tool['id']}/places/"] + [item[2] for item in routes]:
